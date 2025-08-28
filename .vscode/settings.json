@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "handle_commands.h": "c",
+        "stdio.h": "c",
+        "string.h": "c",
+        "teste": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
